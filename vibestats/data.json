@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:01:59Z",
+  "generated_at": "2026-12-22T08:09:19Z",
   "username": "Romboter",
   "days": {
     "2026-04-17": {
@@ -585,15 +585,15 @@
       }
     },
     "2026-12-21": {
-      "sessions": 17,
+      "sessions": 20,
       "active_minutes": 0,
-      "input_tokens": 270,
-      "output_tokens": 44953,
-      "cache_read_tokens": 10603736,
-      "cache_creation_tokens": 897432,
+      "input_tokens": 274,
+      "output_tokens": 45295,
+      "cache_read_tokens": 10672194,
+      "cache_creation_tokens": 966311,
       "models": {
         "<synthetic>": 0,
-        "claude-haiku-5-5": 32,
+        "claude-haiku-5-5": 374,
         "claude-opus-5-5": 35633,
         "claude-sonnet-5-5": 9280,
         "mock-model-1": 8
@@ -603,9 +603,9 @@
       "tool_uses": 82,
       "harnesses": {
         "claude": {
-          "input_tokens": 270,
-          "output_tokens": 44953,
-          "cache_creation_tokens": 897432
+          "input_tokens": 274,
+          "output_tokens": 45295,
+          "cache_creation_tokens": 966311
         }
       }
     },
@@ -904,6 +904,29 @@
           "input_tokens": 628,
           "output_tokens": 127238,
           "cache_creation_tokens": 519932
+        }
+      }
+    },
+    "2026-12-22": {
+      "sessions": 2,
+      "active_minutes": 0,
+      "input_tokens": 210,
+      "output_tokens": 45082,
+      "cache_read_tokens": 17113481,
+      "cache_creation_tokens": 247872,
+      "models": {
+        "claude-haiku-5-5": 57,
+        "claude-sonnet-5-6": 45017,
+        "mock-alpha": 8
+      },
+      "longest_session_minutes": 0,
+      "message_count": 0,
+      "tool_uses": 81,
+      "harnesses": {
+        "claude": {
+          "input_tokens": 210,
+          "output_tokens": 45082,
+          "cache_creation_tokens": 247872
         }
       }
     },
@@ -4058,9 +4081,16 @@
     "2026-12-21": {
       "commits": 0,
       "issues": 0,
+      "prs": 1,
+      "reviews": 0,
+      "total": 73
+    },
+    "2026-12-22": {
+      "commits": 0,
+      "issues": 0,
       "prs": 0,
       "reviews": 0,
-      "total": 39
+      "total": 8
     }
   }
 }
