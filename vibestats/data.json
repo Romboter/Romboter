@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:00:10Z",
+  "generated_at": "2026-12-25T08:18:34Z",
   "username": "Romboter",
   "days": {
     "2026-04-17": {
@@ -609,6 +609,28 @@
         }
       }
     },
+    "2026-12-24": {
+      "sessions": 7,
+      "active_minutes": 0,
+      "input_tokens": 344,
+      "output_tokens": 172553,
+      "cache_read_tokens": 29446279,
+      "cache_creation_tokens": 1260350,
+      "models": {
+        "claude-opus-5-6": 61045,
+        "claude-sonnet-5-6": 111508
+      },
+      "longest_session_minutes": 0,
+      "message_count": 0,
+      "tool_uses": 261,
+      "harnesses": {
+        "claude": {
+          "input_tokens": 344,
+          "output_tokens": 172553,
+          "cache_creation_tokens": 1260350
+        }
+      }
+    },
     "2026-12-10": {
       "sessions": 1,
       "active_minutes": 0,
@@ -776,6 +798,30 @@
           "input_tokens": 228,
           "output_tokens": 33326,
           "cache_creation_tokens": 170964
+        }
+      }
+    },
+    "2026-12-25": {
+      "sessions": 23,
+      "active_minutes": 0,
+      "input_tokens": 1202,
+      "output_tokens": 560974,
+      "cache_read_tokens": 95622914,
+      "cache_creation_tokens": 3987540,
+      "models": {
+        "<synthetic>": 0,
+        "claude-haiku-5-5": 60043,
+        "claude-opus-5-6": 58534,
+        "claude-sonnet-5-6": 442397
+      },
+      "longest_session_minutes": 0,
+      "message_count": 0,
+      "tool_uses": 965,
+      "harnesses": {
+        "claude": {
+          "input_tokens": 1202,
+          "output_tokens": 560974,
+          "cache_creation_tokens": 3987540
         }
       }
     },
@@ -4123,7 +4169,14 @@
       "issues": 0,
       "prs": 1,
       "reviews": 0,
-      "total": 0
+      "total": 200
+    },
+    "2026-12-25": {
+      "commits": 0,
+      "issues": 0,
+      "prs": 0,
+      "reviews": 0,
+      "total": 164
     }
   }
 }
