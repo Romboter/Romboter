@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:59:23Z",
+  "generated_at": "2026-12-29T08:55:43Z",
   "username": "Romboter",
   "days": {
     "2026-04-17": {
@@ -610,23 +610,23 @@
       }
     },
     "2026-12-28": {
-      "sessions": 2,
+      "sessions": 15,
       "active_minutes": 0,
-      "input_tokens": 486,
-      "output_tokens": 180123,
-      "cache_read_tokens": 47939588,
-      "cache_creation_tokens": 718801,
+      "input_tokens": 1914,
+      "output_tokens": 822998,
+      "cache_read_tokens": 178269108,
+      "cache_creation_tokens": 4821041,
       "models": {
-        "claude-sonnet-5-6": 180123
+        "claude-sonnet-5-6": 822998
       },
       "longest_session_minutes": 0,
       "message_count": 0,
-      "tool_uses": 305,
+      "tool_uses": 1350,
       "harnesses": {
         "claude": {
-          "input_tokens": 486,
-          "output_tokens": 180123,
-          "cache_creation_tokens": 718801
+          "input_tokens": 1914,
+          "output_tokens": 822998,
+          "cache_creation_tokens": 4821041
         }
       }
     },
@@ -1034,6 +1034,27 @@
           "input_tokens": 144,
           "output_tokens": 35477,
           "cache_creation_tokens": 314401
+        }
+      }
+    },
+    "2026-12-29": {
+      "sessions": 2,
+      "active_minutes": 0,
+      "input_tokens": 58,
+      "output_tokens": 18223,
+      "cache_read_tokens": 2918239,
+      "cache_creation_tokens": 187976,
+      "models": {
+        "claude-sonnet-5-6": 18223
+      },
+      "longest_session_minutes": 0,
+      "message_count": 0,
+      "tool_uses": 30,
+      "harnesses": {
+        "claude": {
+          "input_tokens": 58,
+          "output_tokens": 18223,
+          "cache_creation_tokens": 187976
         }
       }
     },
@@ -4256,11 +4277,18 @@
       "total": 62
     },
     "2026-12-28": {
+      "commits": 3,
+      "issues": 0,
+      "prs": 3,
+      "reviews": 0,
+      "total": 232
+    },
+    "2026-12-29": {
       "commits": 0,
       "issues": 0,
-      "prs": 1,
+      "prs": 0,
       "reviews": 0,
-      "total": 30
+      "total": 10
     }
   }
 }
