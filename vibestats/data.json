@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:58:48Z",
+  "generated_at": "2026-12-31T08:45:43Z",
   "username": "Romboter",
   "days": {
     "2026-04-17": {
@@ -675,23 +675,23 @@
       }
     },
     "2026-12-31": {
-      "sessions": 5,
+      "sessions": 9,
       "active_minutes": 0,
-      "input_tokens": 152,
-      "output_tokens": 52870,
-      "cache_read_tokens": 6936344,
-      "cache_creation_tokens": 513475,
+      "input_tokens": 452,
+      "output_tokens": 153451,
+      "cache_read_tokens": 27283032,
+      "cache_creation_tokens": 1051104,
       "models": {
-        "claude-sonnet-5-6": 52870
+        "claude-sonnet-5-6": 153451
       },
       "longest_session_minutes": 0,
       "message_count": 0,
-      "tool_uses": 128,
+      "tool_uses": 313,
       "harnesses": {
         "claude": {
-          "input_tokens": 152,
-          "output_tokens": 52870,
-          "cache_creation_tokens": 513475
+          "input_tokens": 452,
+          "output_tokens": 153451,
+          "cache_creation_tokens": 1051104
         }
       }
     },
@@ -4345,7 +4345,7 @@
       "issues": 0,
       "prs": 0,
       "reviews": 0,
-      "total": 24
+      "total": 91
     }
   }
 }
