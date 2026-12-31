@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:47:33Z",
+  "generated_at": "2026-12-31T06:58:48Z",
   "username": "Romboter",
   "days": {
     "2026-04-17": {
@@ -610,23 +610,24 @@
       }
     },
     "2026-12-30": {
-      "sessions": 2,
-      "active_minutes": 0,
-      "input_tokens": 216,
-      "output_tokens": 84329,
-      "cache_read_tokens": 21004805,
-      "cache_creation_tokens": 382218,
+      "sessions": 9,
+      "active_minutes": 2,
+      "input_tokens": 730,
+      "output_tokens": 222214,
+      "cache_read_tokens": 58601204,
+      "cache_creation_tokens": 1438444,
       "models": {
-        "claude-sonnet-5-6": 84329
+        "claude-opus-5-6": 18,
+        "claude-sonnet-5-6": 222196
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 2,
       "message_count": 0,
-      "tool_uses": 137,
+      "tool_uses": 422,
       "harnesses": {
         "claude": {
-          "input_tokens": 216,
-          "output_tokens": 84329,
-          "cache_creation_tokens": 382218
+          "input_tokens": 730,
+          "output_tokens": 222214,
+          "cache_creation_tokens": 1438444
         }
       }
     },
@@ -670,6 +671,27 @@
           "input_tokens": 344,
           "output_tokens": 172553,
           "cache_creation_tokens": 1260350
+        }
+      }
+    },
+    "2026-12-31": {
+      "sessions": 5,
+      "active_minutes": 0,
+      "input_tokens": 152,
+      "output_tokens": 52870,
+      "cache_read_tokens": 6936344,
+      "cache_creation_tokens": 513475,
+      "models": {
+        "claude-sonnet-5-6": 52870
+      },
+      "longest_session_minutes": 0,
+      "message_count": 0,
+      "tool_uses": 128,
+      "harnesses": {
+        "claude": {
+          "input_tokens": 152,
+          "output_tokens": 52870,
+          "cache_creation_tokens": 513475
         }
       }
     },
@@ -4305,18 +4327,25 @@
       "total": 232
     },
     "2026-12-29": {
-      "commits": 0,
+      "commits": 1,
       "issues": 0,
       "prs": 1,
       "reviews": 0,
-      "total": 69
+      "total": 70
     },
     "2026-12-30": {
+      "commits": 12,
+      "issues": 0,
+      "prs": 4,
+      "reviews": 0,
+      "total": 185
+    },
+    "2026-12-31": {
       "commits": 0,
       "issues": 0,
       "prs": 0,
       "reviews": 0,
-      "total": 29
+      "total": 24
     }
   }
 }
