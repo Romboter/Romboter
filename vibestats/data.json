@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:45:43Z",
+  "generated_at": "2026-12-31T08:51:13Z",
   "username": "Romboter",
   "days": {
     "2026-04-17": {
@@ -46,7 +46,7 @@
     },
     "2026-10-19": {
       "sessions": 4,
-      "active_minutes": 0,
+      "active_minutes": 149,
       "input_tokens": 646,
       "output_tokens": 322046,
       "cache_read_tokens": 61127720,
@@ -54,7 +54,7 @@
       "models": {
         "claude-sonnet-5-5": 322046
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 62,
       "message_count": 0,
       "tool_uses": 354,
       "harnesses": {
@@ -87,8 +87,8 @@
       }
     },
     "2026-10-21": {
-      "sessions": 4,
-      "active_minutes": 0,
+      "sessions": 3,
+      "active_minutes": 56,
       "input_tokens": 274,
       "output_tokens": 120047,
       "cache_read_tokens": 24108942,
@@ -96,7 +96,7 @@
       "models": {
         "claude-sonnet-5-5": 120047
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 48,
       "message_count": 0,
       "tool_uses": 104,
       "harnesses": {
@@ -108,24 +108,23 @@
       }
     },
     "2026-10-24": {
-      "sessions": 5,
+      "sessions": 1,
       "active_minutes": 0,
-      "input_tokens": 680,
-      "output_tokens": 161234,
-      "cache_read_tokens": 42071350,
-      "cache_creation_tokens": 625149,
+      "input_tokens": 10,
+      "output_tokens": 1170,
+      "cache_read_tokens": 229168,
+      "cache_creation_tokens": 60632,
       "models": {
-        "claude-opus-5-5": 23434,
-        "claude-sonnet-5-5": 137800
+        "claude-sonnet-5-5": 1170
       },
       "longest_session_minutes": 0,
       "message_count": 0,
-      "tool_uses": 279,
+      "tool_uses": 4,
       "harnesses": {
         "claude": {
-          "input_tokens": 680,
-          "output_tokens": 161234,
-          "cache_creation_tokens": 625149
+          "input_tokens": 10,
+          "output_tokens": 1170,
+          "cache_creation_tokens": 60632
         }
       }
     },
@@ -180,24 +179,23 @@
       }
     },
     "2026-10-26": {
-      "sessions": 4,
-      "active_minutes": 0,
-      "input_tokens": 184,
-      "output_tokens": 78330,
-      "cache_read_tokens": 8001886,
-      "cache_creation_tokens": 361192,
+      "sessions": 1,
+      "active_minutes": 1,
+      "input_tokens": 6,
+      "output_tokens": 1129,
+      "cache_read_tokens": 133287,
+      "cache_creation_tokens": 28807,
       "models": {
-        "claude-opus-5-5": 77201,
         "claude-sonnet-5-5": 1129
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 1,
       "message_count": 0,
-      "tool_uses": 119,
+      "tool_uses": 3,
       "harnesses": {
         "claude": {
-          "input_tokens": 184,
-          "output_tokens": 78330,
-          "cache_creation_tokens": 361192
+          "input_tokens": 6,
+          "output_tokens": 1129,
+          "cache_creation_tokens": 28807
         }
       }
     },
@@ -247,7 +245,7 @@
     },
     "2026-10-18": {
       "sessions": 2,
-      "active_minutes": 0,
+      "active_minutes": 35,
       "input_tokens": 126,
       "output_tokens": 26656,
       "cache_read_tokens": 6143822,
@@ -255,7 +253,7 @@
       "models": {
         "claude-sonnet-5-5": 26656
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 30,
       "message_count": 0,
       "tool_uses": 45,
       "harnesses": {
@@ -288,8 +286,8 @@
       }
     },
     "2026-10-22": {
-      "sessions": 5,
-      "active_minutes": 0,
+      "sessions": 4,
+      "active_minutes": 148,
       "input_tokens": 650,
       "output_tokens": 175291,
       "cache_read_tokens": 48528028,
@@ -297,7 +295,7 @@
       "models": {
         "claude-sonnet-5-5": 175291
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 87,
       "message_count": 0,
       "tool_uses": 255,
       "harnesses": {
@@ -309,24 +307,23 @@
       }
     },
     "2026-10-27": {
-      "sessions": 7,
-      "active_minutes": 0,
-      "input_tokens": 362,
-      "output_tokens": 160853,
-      "cache_read_tokens": 17159466,
-      "cache_creation_tokens": 842192,
+      "sessions": 2,
+      "active_minutes": 28,
+      "input_tokens": 96,
+      "output_tokens": 13206,
+      "cache_read_tokens": 3254585,
+      "cache_creation_tokens": 108392,
       "models": {
-        "claude-opus-5-5": 47114,
-        "claude-sonnet-5-5": 113739
+        "claude-sonnet-5-5": 13206
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 28,
       "message_count": 0,
-      "tool_uses": 144,
+      "tool_uses": 29,
       "harnesses": {
         "claude": {
-          "input_tokens": 362,
-          "output_tokens": 160853,
-          "cache_creation_tokens": 842192
+          "input_tokens": 96,
+          "output_tokens": 13206,
+          "cache_creation_tokens": 108392
         }
       }
     },
@@ -352,24 +349,24 @@
       }
     },
     "2026-10-23": {
-      "sessions": 6,
-      "active_minutes": 0,
-      "input_tokens": 210,
-      "output_tokens": 67545,
-      "cache_read_tokens": 11714240,
-      "cache_creation_tokens": 528249,
+      "sessions": 4,
+      "active_minutes": 56,
+      "input_tokens": 206,
+      "output_tokens": 67178,
+      "cache_read_tokens": 11680872,
+      "cache_creation_tokens": 494446,
       "models": {
         "<synthetic>": 0,
-        "claude-sonnet-5-5": 67545
+        "claude-sonnet-5-5": 67178
       },
-      "longest_session_minutes": 0,
-      "message_count": 34,
-      "tool_uses": 86,
+      "longest_session_minutes": 40,
+      "message_count": 0,
+      "tool_uses": 85,
       "harnesses": {
         "claude": {
-          "input_tokens": 210,
-          "output_tokens": 67545,
-          "cache_creation_tokens": 528249
+          "input_tokens": 206,
+          "output_tokens": 67178,
+          "cache_creation_tokens": 494446
         }
       }
     },
@@ -544,224 +541,222 @@
     },
     "2026-12-19": {
       "sessions": 3,
-      "active_minutes": 0,
-      "input_tokens": 738,
-      "output_tokens": 193047,
-      "cache_read_tokens": 67071663,
-      "cache_creation_tokens": 589376,
+      "active_minutes": 345,
+      "input_tokens": 1290,
+      "output_tokens": 307952,
+      "cache_read_tokens": 125817509,
+      "cache_creation_tokens": 796202,
       "models": {
-        "claude-sonnet-5-5": 193047
+        "claude-sonnet-5-5": 307952
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 299,
       "message_count": 0,
-      "tool_uses": 314,
+      "tool_uses": 487,
       "harnesses": {
         "claude": {
-          "input_tokens": 738,
-          "output_tokens": 193047,
-          "cache_creation_tokens": 589376
+          "input_tokens": 1290,
+          "output_tokens": 307952,
+          "cache_creation_tokens": 796202
         }
       }
     },
     "2026-12-17": {
       "sessions": 2,
-      "active_minutes": 0,
-      "input_tokens": 452,
-      "output_tokens": 100879,
-      "cache_read_tokens": 46385192,
-      "cache_creation_tokens": 340037,
+      "active_minutes": 115,
+      "input_tokens": 494,
+      "output_tokens": 106072,
+      "cache_read_tokens": 53223040,
+      "cache_creation_tokens": 356239,
       "models": {
-        "claude-sonnet-5-5": 100879
+        "claude-sonnet-5-5": 106072
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 106,
       "message_count": 0,
-      "tool_uses": 172,
+      "tool_uses": 182,
       "harnesses": {
         "claude": {
-          "input_tokens": 452,
-          "output_tokens": 100879,
-          "cache_creation_tokens": 340037
+          "input_tokens": 494,
+          "output_tokens": 106072,
+          "cache_creation_tokens": 356239
         }
       }
     },
     "2026-12-21": {
-      "sessions": 20,
-      "active_minutes": 0,
-      "input_tokens": 274,
-      "output_tokens": 45295,
-      "cache_read_tokens": 10672194,
-      "cache_creation_tokens": 966311,
+      "sessions": 5,
+      "active_minutes": 38,
+      "input_tokens": 80,
+      "output_tokens": 36757,
+      "cache_read_tokens": 5027148,
+      "cache_creation_tokens": 233186,
       "models": {
         "<synthetic>": 0,
-        "claude-haiku-5-5": 374,
         "claude-opus-5-5": 35633,
-        "claude-sonnet-5-5": 9280,
-        "mock-model-1": 8
+        "claude-sonnet-5-5": 1124
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 28,
       "message_count": 0,
-      "tool_uses": 82,
+      "tool_uses": 42,
       "harnesses": {
         "claude": {
-          "input_tokens": 274,
-          "output_tokens": 45295,
-          "cache_creation_tokens": 966311
+          "input_tokens": 80,
+          "output_tokens": 36757,
+          "cache_creation_tokens": 233186
         }
       }
     },
     "2026-12-30": {
       "sessions": 9,
-      "active_minutes": 2,
-      "input_tokens": 730,
-      "output_tokens": 222214,
-      "cache_read_tokens": 58601204,
-      "cache_creation_tokens": 1438444,
+      "active_minutes": 214,
+      "input_tokens": 1040,
+      "output_tokens": 320831,
+      "cache_read_tokens": 95472409,
+      "cache_creation_tokens": 1748757,
       "models": {
         "claude-opus-5-6": 18,
-        "claude-sonnet-5-6": 222196
+        "claude-sonnet-5-6": 320813
       },
-      "longest_session_minutes": 2,
+      "longest_session_minutes": 106,
       "message_count": 0,
-      "tool_uses": 422,
+      "tool_uses": 551,
       "harnesses": {
         "claude": {
-          "input_tokens": 730,
-          "output_tokens": 222214,
-          "cache_creation_tokens": 1438444
+          "input_tokens": 1040,
+          "output_tokens": 320831,
+          "cache_creation_tokens": 1748757
         }
       }
     },
     "2026-12-28": {
       "sessions": 15,
-      "active_minutes": 0,
-      "input_tokens": 1914,
-      "output_tokens": 822998,
-      "cache_read_tokens": 178269108,
-      "cache_creation_tokens": 4821041,
+      "active_minutes": 883,
+      "input_tokens": 4016,
+      "output_tokens": 1452378,
+      "cache_read_tokens": 415373981,
+      "cache_creation_tokens": 7239499,
       "models": {
-        "claude-sonnet-5-6": 822998
+        "claude-sonnet-5-6": 1452378
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 360,
       "message_count": 0,
-      "tool_uses": 1350,
+      "tool_uses": 2483,
       "harnesses": {
         "claude": {
-          "input_tokens": 1914,
-          "output_tokens": 822998,
-          "cache_creation_tokens": 4821041
+          "input_tokens": 4016,
+          "output_tokens": 1452378,
+          "cache_creation_tokens": 7239499
         }
       }
     },
     "2026-12-24": {
       "sessions": 7,
-      "active_minutes": 0,
-      "input_tokens": 344,
-      "output_tokens": 172553,
-      "cache_read_tokens": 29446279,
-      "cache_creation_tokens": 1260350,
+      "active_minutes": 73,
+      "input_tokens": 348,
+      "output_tokens": 173241,
+      "cache_read_tokens": 29643117,
+      "cache_creation_tokens": 1263948,
       "models": {
         "claude-opus-5-6": 61045,
-        "claude-sonnet-5-6": 111508
+        "claude-sonnet-5-6": 112196
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 40,
       "message_count": 0,
-      "tool_uses": 261,
+      "tool_uses": 263,
       "harnesses": {
         "claude": {
-          "input_tokens": 344,
-          "output_tokens": 172553,
-          "cache_creation_tokens": 1260350
+          "input_tokens": 348,
+          "output_tokens": 173241,
+          "cache_creation_tokens": 1263948
         }
       }
     },
     "2026-12-31": {
       "sessions": 9,
-      "active_minutes": 0,
-      "input_tokens": 452,
-      "output_tokens": 153451,
-      "cache_read_tokens": 27283032,
-      "cache_creation_tokens": 1051104,
+      "active_minutes": 143,
+      "input_tokens": 456,
+      "output_tokens": 154766,
+      "cache_read_tokens": 27830424,
+      "cache_creation_tokens": 1052780,
       "models": {
-        "claude-sonnet-5-6": 153451
+        "claude-sonnet-5-6": 154766
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 44,
       "message_count": 0,
-      "tool_uses": 313,
+      "tool_uses": 317,
       "harnesses": {
         "claude": {
-          "input_tokens": 452,
-          "output_tokens": 153451,
-          "cache_creation_tokens": 1051104
+          "input_tokens": 456,
+          "output_tokens": 154766,
+          "cache_creation_tokens": 1052780
         }
       }
     },
     "2026-12-10": {
       "sessions": 1,
-      "active_minutes": 0,
-      "input_tokens": 284,
-      "output_tokens": 51908,
-      "cache_read_tokens": 18653721,
-      "cache_creation_tokens": 205476,
+      "active_minutes": 69,
+      "input_tokens": 486,
+      "output_tokens": 75841,
+      "cache_read_tokens": 42694829,
+      "cache_creation_tokens": 527708,
       "models": {
-        "claude-sonnet-5-5": 51908
+        "claude-sonnet-5-5": 75841
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 69,
       "message_count": 0,
-      "tool_uses": 103,
+      "tool_uses": 157,
       "harnesses": {
         "claude": {
-          "input_tokens": 284,
-          "output_tokens": 51908,
-          "cache_creation_tokens": 205476
+          "input_tokens": 486,
+          "output_tokens": 75841,
+          "cache_creation_tokens": 527708
         }
       }
     },
     "2026-12-07": {
       "sessions": 10,
-      "active_minutes": 0,
-      "input_tokens": 1392,
-      "output_tokens": 500122,
-      "cache_read_tokens": 117652269,
-      "cache_creation_tokens": 1573259,
+      "active_minutes": 285,
+      "input_tokens": 1396,
+      "output_tokens": 500377,
+      "cache_read_tokens": 118136120,
+      "cache_creation_tokens": 1573912,
       "models": {
         "claude-opus-5-5": 77042,
-        "claude-sonnet-5-5": 423080
+        "claude-sonnet-5-5": 423335
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 119,
       "message_count": 0,
-      "tool_uses": 707,
+      "tool_uses": 708,
       "harnesses": {
         "claude": {
-          "input_tokens": 1392,
-          "output_tokens": 500122,
-          "cache_creation_tokens": 1573259
+          "input_tokens": 1396,
+          "output_tokens": 500377,
+          "cache_creation_tokens": 1573912
         }
       }
     },
     "2026-12-03": {
       "sessions": 2,
-      "active_minutes": 0,
-      "input_tokens": 518,
-      "output_tokens": 131909,
-      "cache_read_tokens": 50424970,
-      "cache_creation_tokens": 467077,
+      "active_minutes": 96,
+      "input_tokens": 704,
+      "output_tokens": 153170,
+      "cache_read_tokens": 62714173,
+      "cache_creation_tokens": 583022,
       "models": {
-        "claude-sonnet-5-5": 131909
+        "claude-sonnet-5-5": 153170
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 58,
       "message_count": 0,
-      "tool_uses": 211,
+      "tool_uses": 266,
       "harnesses": {
         "claude": {
-          "input_tokens": 518,
-          "output_tokens": 131909,
-          "cache_creation_tokens": 467077
+          "input_tokens": 704,
+          "output_tokens": 153170,
+          "cache_creation_tokens": 583022
         }
       }
     },
     "2026-12-01": {
       "sessions": 1,
-      "active_minutes": 0,
+      "active_minutes": 6,
       "input_tokens": 58,
       "output_tokens": 4308,
       "cache_read_tokens": 2024755,
@@ -769,7 +764,7 @@
       "models": {
         "claude-sonnet-5-5": 4308
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 6,
       "message_count": 0,
       "tool_uses": 9,
       "harnesses": {
@@ -782,137 +777,137 @@
     },
     "2026-12-05": {
       "sessions": 5,
-      "active_minutes": 0,
-      "input_tokens": 782,
-      "output_tokens": 159848,
-      "cache_read_tokens": 45646781,
-      "cache_creation_tokens": 531736,
+      "active_minutes": 130,
+      "input_tokens": 856,
+      "output_tokens": 163697,
+      "cache_read_tokens": 49316619,
+      "cache_creation_tokens": 595462,
       "models": {
-        "claude-sonnet-5-5": 159848
+        "claude-sonnet-5-5": 163697
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 56,
       "message_count": 0,
-      "tool_uses": 326,
+      "tool_uses": 332,
       "harnesses": {
         "claude": {
-          "input_tokens": 782,
-          "output_tokens": 159848,
-          "cache_creation_tokens": 531736
+          "input_tokens": 856,
+          "output_tokens": 163697,
+          "cache_creation_tokens": 595462
         }
       }
     },
     "2026-12-09": {
       "sessions": 1,
-      "active_minutes": 0,
-      "input_tokens": 84,
-      "output_tokens": 6995,
-      "cache_read_tokens": 3690940,
-      "cache_creation_tokens": 97007,
+      "active_minutes": 4,
+      "input_tokens": 86,
+      "output_tokens": 6999,
+      "cache_read_tokens": 3787947,
+      "cache_creation_tokens": 97071,
       "models": {
-        "claude-sonnet-5-5": 6995
+        "claude-sonnet-5-5": 6999
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 4,
       "message_count": 0,
       "tool_uses": 20,
       "harnesses": {
         "claude": {
-          "input_tokens": 84,
-          "output_tokens": 6995,
-          "cache_creation_tokens": 97007
+          "input_tokens": 86,
+          "output_tokens": 6999,
+          "cache_creation_tokens": 97071
         }
       }
     },
     "2026-12-02": {
       "sessions": 3,
-      "active_minutes": 0,
-      "input_tokens": 714,
-      "output_tokens": 153112,
-      "cache_read_tokens": 59430458,
-      "cache_creation_tokens": 569890,
+      "active_minutes": 165,
+      "input_tokens": 806,
+      "output_tokens": 163259,
+      "cache_read_tokens": 70596154,
+      "cache_creation_tokens": 589739,
       "models": {
         "<synthetic>": 0,
-        "claude-sonnet-5-5": 153112
+        "claude-sonnet-5-5": 163259
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 109,
       "message_count": 0,
-      "tool_uses": 282,
+      "tool_uses": 297,
       "harnesses": {
         "claude": {
-          "input_tokens": 714,
-          "output_tokens": 153112,
-          "cache_creation_tokens": 569890
+          "input_tokens": 806,
+          "output_tokens": 163259,
+          "cache_creation_tokens": 589739
         }
       }
     },
     "2026-12-26": {
       "sessions": 16,
-      "active_minutes": 0,
-      "input_tokens": 3410,
-      "output_tokens": 1489411,
-      "cache_read_tokens": 357785142,
-      "cache_creation_tokens": 5731463,
+      "active_minutes": 981,
+      "input_tokens": 5062,
+      "output_tokens": 2014155,
+      "cache_read_tokens": 562715924,
+      "cache_creation_tokens": 7449075,
       "models": {
-        "claude-sonnet-5-6": 1489411
+        "claude-sonnet-5-6": 2014155
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 333,
       "message_count": 0,
-      "tool_uses": 2319,
+      "tool_uses": 3248,
       "harnesses": {
         "claude": {
-          "input_tokens": 3410,
-          "output_tokens": 1489411,
-          "cache_creation_tokens": 5731463
+          "input_tokens": 5062,
+          "output_tokens": 2014155,
+          "cache_creation_tokens": 7449075
         }
       }
     },
     "2026-12-11": {
       "sessions": 1,
-      "active_minutes": 0,
-      "input_tokens": 228,
-      "output_tokens": 33326,
-      "cache_read_tokens": 15211902,
-      "cache_creation_tokens": 170964,
+      "active_minutes": 47,
+      "input_tokens": 232,
+      "output_tokens": 33334,
+      "cache_read_tokens": 15553894,
+      "cache_creation_tokens": 171092,
       "models": {
-        "claude-sonnet-5-5": 33326
+        "claude-sonnet-5-5": 33334
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 47,
       "message_count": 0,
       "tool_uses": 72,
       "harnesses": {
         "claude": {
-          "input_tokens": 228,
-          "output_tokens": 33326,
-          "cache_creation_tokens": 170964
+          "input_tokens": 232,
+          "output_tokens": 33334,
+          "cache_creation_tokens": 171092
         }
       }
     },
     "2026-12-25": {
       "sessions": 43,
-      "active_minutes": 0,
-      "input_tokens": 5150,
-      "output_tokens": 1975621,
-      "cache_read_tokens": 497454560,
-      "cache_creation_tokens": 10517433,
+      "active_minutes": 1448,
+      "input_tokens": 6310,
+      "output_tokens": 2272491,
+      "cache_read_tokens": 630559743,
+      "cache_creation_tokens": 11832336,
       "models": {
         "<synthetic>": 0,
         "claude-haiku-5-5": 61574,
         "claude-opus-5-6": 62862,
-        "claude-sonnet-5-6": 1851185
+        "claude-sonnet-5-6": 2148055
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 321,
       "message_count": 0,
-      "tool_uses": 3499,
+      "tool_uses": 4042,
       "harnesses": {
         "claude": {
-          "input_tokens": 5150,
-          "output_tokens": 1975621,
-          "cache_creation_tokens": 10517433
+          "input_tokens": 6310,
+          "output_tokens": 2272491,
+          "cache_creation_tokens": 11832336
         }
       }
     },
     "2026-12-04": {
       "sessions": 2,
-      "active_minutes": 0,
+      "active_minutes": 84,
       "input_tokens": 448,
       "output_tokens": 78488,
       "cache_read_tokens": 34093112,
@@ -920,7 +915,7 @@
       "models": {
         "claude-sonnet-5-5": 78488
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 56,
       "message_count": 0,
       "tool_uses": 171,
       "harnesses": {
@@ -933,235 +928,235 @@
     },
     "2026-12-06": {
       "sessions": 13,
-      "active_minutes": 0,
-      "input_tokens": 2616,
-      "output_tokens": 917977,
-      "cache_read_tokens": 233954305,
-      "cache_creation_tokens": 2685958,
+      "active_minutes": 553,
+      "input_tokens": 2860,
+      "output_tokens": 1024920,
+      "cache_read_tokens": 265389991,
+      "cache_creation_tokens": 2877453,
       "models": {
         "claude-opus-5-5": 28433,
-        "claude-sonnet-5-5": 889544
+        "claude-sonnet-5-5": 996487
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 217,
       "message_count": 0,
-      "tool_uses": 1270,
+      "tool_uses": 1381,
       "harnesses": {
         "claude": {
-          "input_tokens": 2616,
-          "output_tokens": 917977,
-          "cache_creation_tokens": 2685958
+          "input_tokens": 2860,
+          "output_tokens": 1024920,
+          "cache_creation_tokens": 2877453
         }
       }
     },
     "2026-12-12": {
       "sessions": 2,
-      "active_minutes": 0,
-      "input_tokens": 122,
-      "output_tokens": 7490,
-      "cache_read_tokens": 4815601,
-      "cache_creation_tokens": 101630,
+      "active_minutes": 13,
+      "input_tokens": 124,
+      "output_tokens": 7506,
+      "cache_read_tokens": 4852246,
+      "cache_creation_tokens": 133866,
       "models": {
-        "claude-sonnet-5-5": 7490
+        "claude-sonnet-5-5": 7506
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 11,
       "message_count": 0,
-      "tool_uses": 16,
+      "tool_uses": 17,
       "harnesses": {
         "claude": {
-          "input_tokens": 122,
-          "output_tokens": 7490,
-          "cache_creation_tokens": 101630
+          "input_tokens": 124,
+          "output_tokens": 7506,
+          "cache_creation_tokens": 133866
         }
       }
     },
     "2026-12-13": {
       "sessions": 1,
-      "active_minutes": 0,
-      "input_tokens": 46,
-      "output_tokens": 3940,
-      "cache_read_tokens": 1632124,
-      "cache_creation_tokens": 66844,
+      "active_minutes": 63,
+      "input_tokens": 432,
+      "output_tokens": 55056,
+      "cache_read_tokens": 31407277,
+      "cache_creation_tokens": 279212,
       "models": {
-        "claude-sonnet-5-5": 3940
+        "claude-sonnet-5-5": 55056
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 63,
       "message_count": 0,
-      "tool_uses": 8,
+      "tool_uses": 130,
       "harnesses": {
         "claude": {
-          "input_tokens": 46,
-          "output_tokens": 3940,
-          "cache_creation_tokens": 66844
+          "input_tokens": 432,
+          "output_tokens": 55056,
+          "cache_creation_tokens": 279212
         }
       }
     },
     "2026-12-18": {
       "sessions": 6,
-      "active_minutes": 0,
-      "input_tokens": 934,
-      "output_tokens": 169524,
-      "cache_read_tokens": 59893031,
-      "cache_creation_tokens": 631181,
+      "active_minutes": 374,
+      "input_tokens": 1750,
+      "output_tokens": 353157,
+      "cache_read_tokens": 145934446,
+      "cache_creation_tokens": 1134230,
       "models": {
         "<synthetic>": 0,
-        "claude-sonnet-5-5": 169524
+        "claude-sonnet-5-5": 353157
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 169,
       "message_count": 0,
-      "tool_uses": 368,
+      "tool_uses": 666,
       "harnesses": {
         "claude": {
-          "input_tokens": 934,
-          "output_tokens": 169524,
-          "cache_creation_tokens": 631181
+          "input_tokens": 1750,
+          "output_tokens": 353157,
+          "cache_creation_tokens": 1134230
         }
       }
     },
     "2026-12-08": {
       "sessions": 4,
-      "active_minutes": 0,
-      "input_tokens": 628,
-      "output_tokens": 127238,
-      "cache_read_tokens": 43902835,
-      "cache_creation_tokens": 519932,
+      "active_minutes": 100,
+      "input_tokens": 680,
+      "output_tokens": 127342,
+      "cache_read_tokens": 49914223,
+      "cache_creation_tokens": 524624,
       "models": {
-        "claude-sonnet-5-5": 127238
+        "claude-sonnet-5-5": 127342
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 56,
       "message_count": 0,
       "tool_uses": 259,
       "harnesses": {
         "claude": {
-          "input_tokens": 628,
-          "output_tokens": 127238,
-          "cache_creation_tokens": 519932
+          "input_tokens": 680,
+          "output_tokens": 127342,
+          "cache_creation_tokens": 524624
         }
       }
     },
     "2026-12-22": {
       "sessions": 2,
-      "active_minutes": 0,
-      "input_tokens": 578,
-      "output_tokens": 147914,
-      "cache_read_tokens": 59263621,
-      "cache_creation_tokens": 731369,
+      "active_minutes": 117,
+      "input_tokens": 698,
+      "output_tokens": 155738,
+      "cache_read_tokens": 75538431,
+      "cache_creation_tokens": 797628,
       "models": {
-        "claude-sonnet-5-6": 147914
+        "claude-sonnet-5-6": 155738
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 84,
       "message_count": 0,
-      "tool_uses": 277,
+      "tool_uses": 300,
       "harnesses": {
         "claude": {
-          "input_tokens": 578,
-          "output_tokens": 147914,
-          "cache_creation_tokens": 731369
+          "input_tokens": 698,
+          "output_tokens": 155738,
+          "cache_creation_tokens": 797628
         }
       }
     },
     "2026-12-27": {
       "sessions": 1,
-      "active_minutes": 0,
-      "input_tokens": 144,
-      "output_tokens": 35477,
-      "cache_read_tokens": 17660284,
-      "cache_creation_tokens": 314401,
+      "active_minutes": 25,
+      "input_tokens": 170,
+      "output_tokens": 35529,
+      "cache_read_tokens": 22249823,
+      "cache_creation_tokens": 315273,
       "models": {
-        "claude-sonnet-5-6": 35477
+        "claude-sonnet-5-6": 35529
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 25,
       "message_count": 0,
       "tool_uses": 80,
       "harnesses": {
         "claude": {
-          "input_tokens": 144,
-          "output_tokens": 35477,
-          "cache_creation_tokens": 314401
+          "input_tokens": 170,
+          "output_tokens": 35529,
+          "cache_creation_tokens": 315273
         }
       }
     },
     "2026-12-29": {
       "sessions": 2,
-      "active_minutes": 0,
-      "input_tokens": 260,
-      "output_tokens": 64981,
-      "cache_read_tokens": 20525553,
-      "cache_creation_tokens": 367419,
+      "active_minutes": 103,
+      "input_tokens": 668,
+      "output_tokens": 151403,
+      "cache_read_tokens": 74334348,
+      "cache_creation_tokens": 655635,
       "models": {
-        "claude-sonnet-5-6": 64981
+        "claude-sonnet-5-6": 151403
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 68,
       "message_count": 0,
-      "tool_uses": 116,
+      "tool_uses": 281,
       "harnesses": {
         "claude": {
-          "input_tokens": 260,
-          "output_tokens": 64981,
-          "cache_creation_tokens": 367419
+          "input_tokens": 668,
+          "output_tokens": 151403,
+          "cache_creation_tokens": 655635
         }
       }
     },
     "2026-12-16": {
       "sessions": 1,
-      "active_minutes": 0,
-      "input_tokens": 84,
-      "output_tokens": 12719,
-      "cache_read_tokens": 4507658,
-      "cache_creation_tokens": 129881,
+      "active_minutes": 9,
+      "input_tokens": 146,
+      "output_tokens": 14105,
+      "cache_read_tokens": 8620598,
+      "cache_creation_tokens": 134210,
       "models": {
-        "claude-sonnet-5-5": 12719
+        "claude-sonnet-5-5": 14105
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 9,
       "message_count": 0,
-      "tool_uses": 38,
+      "tool_uses": 44,
       "harnesses": {
         "claude": {
-          "input_tokens": 84,
-          "output_tokens": 12719,
-          "cache_creation_tokens": 129881
+          "input_tokens": 146,
+          "output_tokens": 14105,
+          "cache_creation_tokens": 134210
         }
       }
     },
     "2026-12-23": {
       "sessions": 4,
-      "active_minutes": 0,
-      "input_tokens": 518,
-      "output_tokens": 119447,
-      "cache_read_tokens": 37179903,
-      "cache_creation_tokens": 634332,
+      "active_minutes": 648,
+      "input_tokens": 2770,
+      "output_tokens": 885339,
+      "cache_read_tokens": 301099581,
+      "cache_creation_tokens": 2986138,
       "models": {
-        "claude-sonnet-5-6": 119447
+        "claude-sonnet-5-6": 885339
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 592,
       "message_count": 0,
-      "tool_uses": 279,
+      "tool_uses": 1535,
       "harnesses": {
         "claude": {
-          "input_tokens": 518,
-          "output_tokens": 119447,
-          "cache_creation_tokens": 634332
+          "input_tokens": 2770,
+          "output_tokens": 885339,
+          "cache_creation_tokens": 2986138
         }
       }
     },
     "2026-12-20": {
-      "sessions": 26,
-      "active_minutes": 0,
-      "input_tokens": 2644,
-      "output_tokens": 826880,
-      "cache_read_tokens": 204331369,
-      "cache_creation_tokens": 3660927,
+      "sessions": 25,
+      "active_minutes": 736,
+      "input_tokens": 3230,
+      "output_tokens": 1020728,
+      "cache_read_tokens": 274600401,
+      "cache_creation_tokens": 4138496,
       "models": {
         "claude-sonnet-5": 2181,
-        "claude-sonnet-5-5": 824699
+        "claude-sonnet-5-5": 1018547
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 499,
       "message_count": 0,
-      "tool_uses": 1114,
+      "tool_uses": 1331,
       "harnesses": {
         "claude": {
-          "input_tokens": 2644,
-          "output_tokens": 826880,
-          "cache_creation_tokens": 3660927
+          "input_tokens": 3230,
+          "output_tokens": 1020728,
+          "cache_creation_tokens": 4138496
         }
       }
     },
@@ -2302,7 +2297,7 @@
     },
     "2026-11-19": {
       "sessions": 4,
-      "active_minutes": 0,
+      "active_minutes": 95,
       "input_tokens": 492,
       "output_tokens": 109086,
       "cache_read_tokens": 42154475,
@@ -2310,7 +2305,7 @@
       "models": {
         "claude-sonnet-5-5": 109086
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 58,
       "message_count": 0,
       "tool_uses": 244,
       "harnesses": {
@@ -2323,28 +2318,29 @@
     },
     "2026-11-15": {
       "sessions": 4,
-      "active_minutes": 0,
-      "input_tokens": 374,
-      "output_tokens": 69521,
-      "cache_read_tokens": 20608795,
-      "cache_creation_tokens": 403451,
+      "active_minutes": 171,
+      "input_tokens": 828,
+      "output_tokens": 197725,
+      "cache_read_tokens": 57669162,
+      "cache_creation_tokens": 615241,
       "models": {
-        "claude-sonnet-5-5": 69521
+        "<synthetic>": 0,
+        "claude-sonnet-5-5": 197725
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 111,
       "message_count": 0,
-      "tool_uses": 164,
+      "tool_uses": 278,
       "harnesses": {
         "claude": {
-          "input_tokens": 374,
-          "output_tokens": 69521,
-          "cache_creation_tokens": 403451
+          "input_tokens": 828,
+          "output_tokens": 197725,
+          "cache_creation_tokens": 615241
         }
       }
     },
     "2026-11-17": {
       "sessions": 1,
-      "active_minutes": 0,
+      "active_minutes": 37,
       "input_tokens": 198,
       "output_tokens": 33276,
       "cache_read_tokens": 10437088,
@@ -2352,7 +2348,7 @@
       "models": {
         "claude-sonnet-5-5": 33276
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 37,
       "message_count": 0,
       "tool_uses": 75,
       "harnesses": {
@@ -2364,115 +2360,115 @@
       }
     },
     "2026-11-21": {
-      "sessions": 12,
-      "active_minutes": 0,
-      "input_tokens": 1314,
-      "output_tokens": 307457,
-      "cache_read_tokens": 96952946,
-      "cache_creation_tokens": 1421845,
+      "sessions": 11,
+      "active_minutes": 267,
+      "input_tokens": 1402,
+      "output_tokens": 325671,
+      "cache_read_tokens": 116977328,
+      "cache_creation_tokens": 1402761,
       "models": {
         "<synthetic>": 0,
         "claude-opus-5-5": 18127,
-        "claude-sonnet-5-5": 289330
+        "claude-sonnet-5-5": 307544
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 81,
       "message_count": 0,
-      "tool_uses": 598,
+      "tool_uses": 635,
       "harnesses": {
         "claude": {
-          "input_tokens": 1314,
-          "output_tokens": 307457,
-          "cache_creation_tokens": 1421845
+          "input_tokens": 1402,
+          "output_tokens": 325671,
+          "cache_creation_tokens": 1402761
         }
       }
     },
     "2026-11-30": {
       "sessions": 2,
-      "active_minutes": 0,
-      "input_tokens": 228,
-      "output_tokens": 31914,
-      "cache_read_tokens": 11697328,
-      "cache_creation_tokens": 150402,
+      "active_minutes": 147,
+      "input_tokens": 810,
+      "output_tokens": 212753,
+      "cache_read_tokens": 116354652,
+      "cache_creation_tokens": 531987,
       "models": {
-        "claude-sonnet-5-5": 31914
+        "claude-sonnet-5-5": 212753
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 140,
       "message_count": 0,
-      "tool_uses": 61,
+      "tool_uses": 303,
       "harnesses": {
         "claude": {
-          "input_tokens": 228,
-          "output_tokens": 31914,
-          "cache_creation_tokens": 150402
+          "input_tokens": 810,
+          "output_tokens": 212753,
+          "cache_creation_tokens": 531987
         }
       }
     },
     "2026-11-28": {
       "sessions": 2,
-      "active_minutes": 0,
-      "input_tokens": 94,
-      "output_tokens": 38124,
-      "cache_read_tokens": 4152838,
-      "cache_creation_tokens": 113718,
+      "active_minutes": 44,
+      "input_tokens": 224,
+      "output_tokens": 83309,
+      "cache_read_tokens": 12655910,
+      "cache_creation_tokens": 220047,
       "models": {
-        "claude-sonnet-5-5": 38124
+        "claude-sonnet-5-5": 83309
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 33,
       "message_count": 0,
-      "tool_uses": 19,
+      "tool_uses": 48,
       "harnesses": {
         "claude": {
-          "input_tokens": 94,
-          "output_tokens": 38124,
-          "cache_creation_tokens": 113718
+          "input_tokens": 224,
+          "output_tokens": 83309,
+          "cache_creation_tokens": 220047
         }
       }
     },
     "2026-11-14": {
       "sessions": 5,
-      "active_minutes": 0,
-      "input_tokens": 642,
-      "output_tokens": 122400,
-      "cache_read_tokens": 37530736,
-      "cache_creation_tokens": 710832,
+      "active_minutes": 233,
+      "input_tokens": 654,
+      "output_tokens": 124434,
+      "cache_read_tokens": 37979108,
+      "cache_creation_tokens": 940264,
       "models": {
-        "claude-sonnet-5-5": 122400
+        "claude-sonnet-5-5": 124434
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 115,
       "message_count": 0,
       "tool_uses": 251,
       "harnesses": {
         "claude": {
-          "input_tokens": 642,
-          "output_tokens": 122400,
-          "cache_creation_tokens": 710832
+          "input_tokens": 654,
+          "output_tokens": 124434,
+          "cache_creation_tokens": 940264
         }
       }
     },
     "2026-11-24": {
-      "sessions": 3,
-      "active_minutes": 0,
-      "input_tokens": 562,
-      "output_tokens": 143384,
-      "cache_read_tokens": 50110951,
-      "cache_creation_tokens": 417040,
+      "sessions": 2,
+      "active_minutes": 147,
+      "input_tokens": 560,
+      "output_tokens": 143370,
+      "cache_read_tokens": 50075328,
+      "cache_creation_tokens": 393672,
       "models": {
-        "claude-sonnet-5-5": 143384
+        "claude-sonnet-5-5": 143370
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 123,
       "message_count": 0,
       "tool_uses": 243,
       "harnesses": {
         "claude": {
-          "input_tokens": 562,
-          "output_tokens": 143384,
-          "cache_creation_tokens": 417040
+          "input_tokens": 560,
+          "output_tokens": 143370,
+          "cache_creation_tokens": 393672
         }
       }
     },
     "2026-11-10": {
       "sessions": 2,
-      "active_minutes": 0,
+      "active_minutes": 145,
       "input_tokens": 594,
       "output_tokens": 265000,
       "cache_read_tokens": 51523870,
@@ -2480,7 +2476,7 @@
       "models": {
         "claude-sonnet-5-5": 265000
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 86,
       "message_count": 0,
       "tool_uses": 336,
       "harnesses": {
@@ -2514,7 +2510,7 @@
     },
     "2026-11-09": {
       "sessions": 6,
-      "active_minutes": 0,
+      "active_minutes": 203,
       "input_tokens": 806,
       "output_tokens": 271140,
       "cache_read_tokens": 91303267,
@@ -2522,7 +2518,7 @@
       "models": {
         "claude-sonnet-5-5": 271140
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 167,
       "message_count": 0,
       "tool_uses": 349,
       "harnesses": {
@@ -2535,28 +2531,28 @@
     },
     "2026-11-02": {
       "sessions": 2,
-      "active_minutes": 0,
-      "input_tokens": 188,
-      "output_tokens": 32864,
-      "cache_read_tokens": 7661809,
-      "cache_creation_tokens": 182358,
+      "active_minutes": 57,
+      "input_tokens": 192,
+      "output_tokens": 33143,
+      "cache_read_tokens": 7848531,
+      "cache_creation_tokens": 183155,
       "models": {
-        "claude-sonnet-5-5": 32864
+        "claude-sonnet-5-5": 33143
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 40,
       "message_count": 0,
-      "tool_uses": 59,
+      "tool_uses": 61,
       "harnesses": {
         "claude": {
-          "input_tokens": 188,
-          "output_tokens": 32864,
-          "cache_creation_tokens": 182358
+          "input_tokens": 192,
+          "output_tokens": 33143,
+          "cache_creation_tokens": 183155
         }
       }
     },
     "2026-11-11": {
       "sessions": 3,
-      "active_minutes": 0,
+      "active_minutes": 10,
       "input_tokens": 60,
       "output_tokens": 6106,
       "cache_read_tokens": 1648284,
@@ -2564,7 +2560,7 @@
       "models": {
         "claude-sonnet-5-5": 6106
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 9,
       "message_count": 0,
       "tool_uses": 25,
       "harnesses": {
@@ -2577,29 +2573,29 @@
     },
     "2026-11-25": {
       "sessions": 6,
-      "active_minutes": 0,
-      "input_tokens": 760,
-      "output_tokens": 162400,
-      "cache_read_tokens": 50453745,
-      "cache_creation_tokens": 783093,
+      "active_minutes": 134,
+      "input_tokens": 880,
+      "output_tokens": 176488,
+      "cache_read_tokens": 60127380,
+      "cache_creation_tokens": 974442,
       "models": {
         "<synthetic>": 0,
-        "claude-sonnet-5-5": 162400
+        "claude-sonnet-5-5": 176488
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 49,
       "message_count": 0,
-      "tool_uses": 324,
+      "tool_uses": 356,
       "harnesses": {
         "claude": {
-          "input_tokens": 760,
-          "output_tokens": 162400,
-          "cache_creation_tokens": 783093
+          "input_tokens": 880,
+          "output_tokens": 176488,
+          "cache_creation_tokens": 974442
         }
       }
     },
     "2026-11-13": {
       "sessions": 1,
-      "active_minutes": 0,
+      "active_minutes": 2,
       "input_tokens": 6,
       "output_tokens": 2651,
       "cache_read_tokens": 116174,
@@ -2607,7 +2603,7 @@
       "models": {
         "claude-sonnet-5-5": 2651
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 2,
       "message_count": 0,
       "tool_uses": 2,
       "harnesses": {
@@ -2620,7 +2616,7 @@
     },
     "2026-11-18": {
       "sessions": 6,
-      "active_minutes": 0,
+      "active_minutes": 250,
       "input_tokens": 1130,
       "output_tokens": 297217,
       "cache_read_tokens": 80106480,
@@ -2629,7 +2625,7 @@
         "claude-opus-5-5": 11512,
         "claude-sonnet-5-5": 285705
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 92,
       "message_count": 0,
       "tool_uses": 420,
       "harnesses": {
@@ -2641,29 +2637,29 @@
       }
     },
     "2026-11-08": {
-      "sessions": 7,
-      "active_minutes": 0,
-      "input_tokens": 1334,
-      "output_tokens": 446908,
-      "cache_read_tokens": 118187398,
-      "cache_creation_tokens": 1525270,
+      "sessions": 3,
+      "active_minutes": 89,
+      "input_tokens": 496,
+      "output_tokens": 172956,
+      "cache_read_tokens": 53616683,
+      "cache_creation_tokens": 474062,
       "models": {
-        "claude-sonnet-5-5": 446908
+        "claude-sonnet-5-5": 172956
       },
-      "longest_session_minutes": 0,
-      "message_count": 2776,
-      "tool_uses": 575,
+      "longest_session_minutes": 79,
+      "message_count": 0,
+      "tool_uses": 237,
       "harnesses": {
         "claude": {
-          "input_tokens": 1334,
-          "output_tokens": 446908,
-          "cache_creation_tokens": 1525270
+          "input_tokens": 496,
+          "output_tokens": 172956,
+          "cache_creation_tokens": 474062
         }
       }
     },
     "2026-11-22": {
       "sessions": 9,
-      "active_minutes": 0,
+      "active_minutes": 375,
       "input_tokens": 1764,
       "output_tokens": 576022,
       "cache_read_tokens": 216134492,
@@ -2673,7 +2669,7 @@
         "claude-opus-5-5": 31803,
         "claude-sonnet-5-5": 544219
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 129,
       "message_count": 0,
       "tool_uses": 760,
       "harnesses": {
@@ -2686,7 +2682,7 @@
     },
     "2026-11-27": {
       "sessions": 4,
-      "active_minutes": 0,
+      "active_minutes": 122,
       "input_tokens": 458,
       "output_tokens": 84674,
       "cache_read_tokens": 24780948,
@@ -2695,7 +2691,7 @@
         "claude-opus-5-5": 6718,
         "claude-sonnet-5-5": 77956
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 62,
       "message_count": 0,
       "tool_uses": 168,
       "harnesses": {
@@ -2708,28 +2704,28 @@
     },
     "2026-11-29": {
       "sessions": 3,
-      "active_minutes": 0,
-      "input_tokens": 292,
-      "output_tokens": 69767,
-      "cache_read_tokens": 18007622,
-      "cache_creation_tokens": 207685,
+      "active_minutes": 56,
+      "input_tokens": 358,
+      "output_tokens": 71384,
+      "cache_read_tokens": 20987560,
+      "cache_creation_tokens": 214269,
       "models": {
-        "claude-sonnet-5-5": 69767
+        "claude-sonnet-5-5": 71384
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 27,
       "message_count": 0,
-      "tool_uses": 114,
+      "tool_uses": 116,
       "harnesses": {
         "claude": {
-          "input_tokens": 292,
-          "output_tokens": 69767,
-          "cache_creation_tokens": 207685
+          "input_tokens": 358,
+          "output_tokens": 71384,
+          "cache_creation_tokens": 214269
         }
       }
     },
     "2026-11-16": {
       "sessions": 2,
-      "active_minutes": 0,
+      "active_minutes": 66,
       "input_tokens": 318,
       "output_tokens": 188346,
       "cache_read_tokens": 35347686,
@@ -2738,7 +2734,7 @@
         "<synthetic>": 0,
         "claude-sonnet-5-5": 188346
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 64,
       "message_count": 0,
       "tool_uses": 170,
       "harnesses": {
@@ -2751,28 +2747,28 @@
     },
     "2026-11-23": {
       "sessions": 2,
-      "active_minutes": 0,
-      "input_tokens": 452,
-      "output_tokens": 119673,
-      "cache_read_tokens": 40787686,
-      "cache_creation_tokens": 358852,
+      "active_minutes": 96,
+      "input_tokens": 480,
+      "output_tokens": 119715,
+      "cache_read_tokens": 42849722,
+      "cache_creation_tokens": 661241,
       "models": {
-        "claude-sonnet-5-5": 119673
+        "claude-sonnet-5-5": 119715
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 79,
       "message_count": 0,
       "tool_uses": 175,
       "harnesses": {
         "claude": {
-          "input_tokens": 452,
-          "output_tokens": 119673,
-          "cache_creation_tokens": 358852
+          "input_tokens": 480,
+          "output_tokens": 119715,
+          "cache_creation_tokens": 661241
         }
       }
     },
     "2026-11-20": {
       "sessions": 3,
-      "active_minutes": 0,
+      "active_minutes": 132,
       "input_tokens": 594,
       "output_tokens": 201185,
       "cache_read_tokens": 69732451,
@@ -2780,7 +2776,7 @@
       "models": {
         "claude-sonnet-5-5": 201185
       },
-      "longest_session_minutes": 0,
+      "longest_session_minutes": 113,
       "message_count": 0,
       "tool_uses": 257,
       "harnesses": {
@@ -4345,7 +4341,7 @@
       "issues": 0,
       "prs": 0,
       "reviews": 0,
-      "total": 91
+      "total": 152
     }
   }
 }
